@@ -126,3 +126,4 @@
 - [@niamtokik list](https://twitter.com/niamtokik/lists/events)
 - [Conference index](https://conferenceindex.org/conferences/security) - mostly academic conferences
 - [Confslist](https://confslist.com)
+- [Confs.ai](https://confs.ai/events/security) - security conferences (RSAC, Black Hat, DEF CON, BSides) and local meetups
